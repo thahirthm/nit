@@ -158,11 +158,12 @@ export function Header() {
                 </button>
               </div>
               
-              <div className={`w-[1px] h-8 transition-colors duration-300 ${isTransparent ? 'bg-white/30' : 'bg-gray-200'}`}></div>
+              {/* Desktop only: below xl the side-menu button (+) is shown instead, so tablets don't get two "+" icons. */}
+              <div className={`hidden xl:block w-[1px] h-8 transition-colors duration-300 ${isTransparent ? 'bg-white/30' : 'bg-gray-200'}`}></div>
               <button
                 onClick={() => setIsMegaMenuOpen(true)}
                 aria-label="Open full menu"
-                className={`cursor-pointer ${isTransparent ? 'text-white' : 'text-[#2b307d]'}`}
+                className={`hidden xl:block cursor-pointer ${isTransparent ? 'text-white' : 'text-[#2b307d]'}`}
               >
                 <Plus className="w-5 h-5" strokeWidth={1.5} />
               </button>
