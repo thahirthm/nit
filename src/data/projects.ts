@@ -128,7 +128,7 @@ const hotProjects: Project[] = [
     value: "76M SAR",
     year: "2017",
     scope: scopeEpc,
-    completion: "202",
+    completion: "2022",
   },
   {
     title: { en: "HV 1222 Al-Jawad 110/13.8 kV S/S Jeddah", ar: "محطة تحويل HV 1222 الجواد 110/13.8 كيلوفولت بجدة" },
