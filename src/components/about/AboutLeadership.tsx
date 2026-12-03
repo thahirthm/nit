@@ -43,6 +43,12 @@ const leadership: Team = {
     image: "/images/team/nahil-bakri.png",
     linkedin: "https://www.linkedin.com/in/nahil-bakri-31973357/",
   },
+  p5: {
+    name: { en: "Islam Mohammed Osama", ar: "اسلام محمد أسامة" },
+    role: { en: "CIO", ar: "الرئيس التنفيذي لتقنية المعلومات" },
+    image: "/images/team/islam-mohammed-osama.png",
+    linkedin: "https://www.linkedin.com/in/osama-islam-75690b11/",
+  },
 };
 
 const executiveTeam: Team = {
