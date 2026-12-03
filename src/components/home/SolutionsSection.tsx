@@ -39,7 +39,7 @@ const solutions = [
     capabilities: [
       { en: "Transmission and Distribution / Advanced Energy", slug: "transmission-distribution", ar: "النقل والتوزيع / الطاقة المتقدمة", image: "/images/s-1.png" },
       { en: "Energy Solutions (Energy Efficiency)", slug: "energy-efficiency", ar: "حلول الطاقة (كفاءة الطاقة)", image: "/images/s-5.png" },
-      { en: "Industries (Industrial Solutions)", slug: "industrial", ar: "الصناعات (الحلول الصناعية)", image: "/images/s-4.png" },
+      { en: "Industries (Industrial Solutions)", slug: "industrial", ar: "الصناعات (الحلول الصناعية)", image: "/images/industrial-solutions.png" },
       { en: "Water Infrastructure", slug: "water", ar: "البنية التحتية للمياه", image: "/images/s3.png" },
       { en: "Communication and Technology (ICT)", slug: "ict", ar: "الاتصالات والتقنية (ICT)", image: "/images/s-2.png" },
       { en: "Infrastructure Services (O&M and MEP)", slug: "infrastructure-services", ar: "خدمات البنية التحتية (التشغيل والصيانة والأعمال الكهروميكانيكية)", image: "/images/s5.png" },

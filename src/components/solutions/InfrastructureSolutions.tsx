@@ -40,7 +40,7 @@ const tabs = [
     slug: "industrial",
     tab: { en: "Industries (Industrial Solutions)", ar: "الصناعات (الحلول الصناعية)" },
     title: { en: "Industries (Industrial Solutions)", ar: "الصناعات (الحلول الصناعية)" },
-    image: "/images/s-4.png",
+    image: "/images/industrial-solutions.png",
     description: {
       en: "Industrial equipment procurement, installation, & commissioning in continuous process industries.",
       ar: "توريد وتركيب وتشغيل المعدات الصناعية في الصناعات ذات العمليات المستمرة.",
