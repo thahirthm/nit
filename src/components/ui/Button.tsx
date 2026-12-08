@@ -64,6 +64,15 @@ export function Button({
     </>
   );
 
+  // External sites (e.g. the careers platform) open in a new tab so visitors keep the NIT site open.
+  if (href && /^https?:\/\//.test(href)) {
+    return (
+      <a href={href} target="_blank" rel="noopener noreferrer" dir={isRtl ? 'rtl' : 'ltr'} className={containerClasses}>
+        {content}
+      </a>
+    );
+  }
+
   if (href) {
     return (
       <Link href={href} dir={isRtl ? 'rtl' : 'ltr'} className={containerClasses}>

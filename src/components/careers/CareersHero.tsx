@@ -4,6 +4,7 @@ import Image from "next/image";
 import { motion } from "motion/react";
 import { Button } from "@/components/ui/Button";
 import { useLanguage } from "@/context/LanguageContext";
+import { CAREERS_PORTAL_URL } from "@/lib/careers";
 
 const easeOut = [0.16, 1, 0.3, 1] as const;
 
@@ -47,7 +48,7 @@ export function CareersHero() {
             transition={{ duration: 0.8, delay: 0.4, ease: easeOut }}
             className={`absolute bottom-6 sm:bottom-8 ${isAr ? "right-6 sm:right-8" : "left-6 sm:left-8"}`}
           >
-            <Button href="#apply-form" variant="secondary">
+            <Button href={CAREERS_PORTAL_URL} variant="secondary">
               {isAr ? "فرصنا الوظيفية" : "Our opportunities"}
             </Button>
           </motion.div>
@@ -76,22 +77,6 @@ export function CareersHero() {
                 ? "انضم إلى فريق تسهم أعماله في تنفيذ مشاريع على نطاق وطني، وتعزيز موثوقية العمليات، ودعم المرحلة المقبلة من نمو المملكة."
                 : "Join a team where your work contributes to national-scale projects, reliable operations, and the Kingdom's next phase of growth."}
             </motion.p>
-
-            <motion.div
-              initial={{ opacity: 0, y: 24 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: 0.4, ease: easeOut }}
-              className="sm:hidden"
-            >
-              <Button
-                variant="primary"
-                onClick={() =>
-                  document.getElementById("apply-form")?.scrollIntoView({ behavior: "smooth", block: "start" })
-                }
-              >
-                {isAr ? "الانتقال إلى النموذج" : "Go to form"}
-              </Button>
-            </motion.div>
           </div>
         </div>
       </div>

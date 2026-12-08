@@ -3,6 +3,8 @@
 import { useState } from "react";
 import { useLanguage } from "@/context/LanguageContext";
 import { Reveal } from "@/components/ui/Reveal";
+import { Button } from "@/components/ui/Button";
+import { CAREERS_PORTAL_URL } from "@/lib/careers";
 
 type IconProps = { active?: boolean };
 
@@ -82,10 +84,20 @@ export function CareersWhyUs() {
   return (
     <section className={`w-full bg-white pt-[60px] lg:pt-[100px] ${isAr ? "font-arabic" : "font-[family-name:var(--font-futura)]"}`}>
       <div className="w-full px-6 lg:site-gutter">
-        <Reveal delay={0} duration={0.8} y={30}>
-          <h2 dir={isAr ? "rtl" : "ltr"} className="text-gray-900 text-[26px] leading-[1.15] md:text-[38px] lg:text-[48px] font-extralight tracking-tight mb-8 lg:mb-10">
+        {/* Heading with the careers-platform button beside it (stacked under it on mobile) */}
+        <Reveal
+          delay={0}
+          duration={0.8}
+          y={30}
+          dir={isAr ? "rtl" : "ltr"}
+          className="flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between mb-8 lg:mb-10"
+        >
+          <h2 className="text-gray-900 text-[26px] leading-[1.15] md:text-[38px] lg:text-[48px] font-extralight tracking-tight">
             {isAr ? "لماذا العمل معنا؟" : "Why work with us"}
           </h2>
+          <Button href={CAREERS_PORTAL_URL} variant="primary" className="self-start sm:self-auto shrink-0">
+            {isAr ? "استكشف الفرص الوظيفية" : "Explore opportunities"}
+          </Button>
         </Reveal>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 lg:gap-6">

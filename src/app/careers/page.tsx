@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { CareersHero } from "@/components/careers/CareersHero";
 import { CareersWhyUs } from "@/components/careers/CareersWhyUs";
 import { CareersGallery } from "@/components/careers/CareersGallery";
-import { CareersApply } from "@/components/careers/CareersApply";
 import { Reveal } from "@/components/ui/Reveal";
 
 export const metadata: Metadata = {
@@ -20,9 +19,8 @@ export default function CareersPage() {
         <CareersWhyUs />
       </Reveal>
 
-      <Reveal>
-        <CareersApply />
-      </Reveal>
+      {/* The on-site application form (CareersApply) was replaced by the "Explore opportunities"
+          button in CareersWhyUs, which links to the external careers platform. */}
 
       <Reveal>
         <CareersGallery />
