@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { CareersHero } from "@/components/careers/CareersHero";
+import { CareersOpenRoles } from "@/components/careers/CareersOpenRoles";
 import { CareersWhyUs } from "@/components/careers/CareersWhyUs";
 import { CareersGallery } from "@/components/careers/CareersGallery";
 import { Reveal } from "@/components/ui/Reveal";
@@ -14,6 +15,10 @@ export default function CareersPage() {
     <main className="min-h-screen">
       {/* Hero — no reveal, it's the immediate above-the-fold content */}
       <CareersHero />
+
+      <Reveal>
+        <CareersOpenRoles />
+      </Reveal>
 
       <Reveal>
         <CareersWhyUs />
