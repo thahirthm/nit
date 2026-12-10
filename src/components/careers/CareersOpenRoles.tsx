@@ -39,7 +39,7 @@ export function CareersOpenRoles() {
               <span className="block text-[14px] sm:text-[15px] font-medium tracking-wide uppercase text-[#2E368F]">
                 {isAr ? "نوظّف الآن" : "Now hiring"}
               </span>
-              <h2 className="mt-0.5 text-[#141a3c] text-[28px] sm:text-[34px] leading-[1.15] font-medium">
+              <h2 className="mt-0.5 text-gray-900 text-[28px] sm:text-[34px] leading-[1.15] font-extralight tracking-tight">
                 {isAr ? "وظائف شاغرة في نسما للبنية التحتية والتقنية." : "Open roles in NIT."}
               </h2>
               <p className="mt-1 text-gray-500 text-[16px] sm:text-[18px] leading-snug font-normal">
