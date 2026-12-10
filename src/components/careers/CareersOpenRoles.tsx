@@ -27,7 +27,7 @@ export function CareersOpenRoles() {
       <div className="w-full px-6 lg:site-gutter">
         <div
           dir={isAr ? "rtl" : "ltr"}
-          className="border border-[#2E368F]/70 px-5 py-6 sm:px-8 lg:px-10 lg:py-7 flex flex-col lg:flex-row lg:items-center gap-6 lg:gap-10"
+          className="border border-gray-200 px-5 py-6 sm:px-8 lg:px-10 lg:py-7 flex flex-col lg:flex-row lg:items-center gap-6 lg:gap-10"
         >
           {/* Icon + divider + text */}
           <div className="flex items-center gap-6 sm:gap-9 flex-1 min-w-0">

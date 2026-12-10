@@ -49,7 +49,7 @@ export function CareersHero() {
             className={`absolute bottom-6 sm:bottom-8 ${isAr ? "right-6 sm:right-8" : "left-6 sm:left-8"}`}
           >
             <Button href={CAREERS_PORTAL_URL} variant="secondary">
-              {isAr ? "فرصنا الوظيفية" : "Our opportunities"}
+              {isAr ? "استكشف الفرص الوظيفية" : "Explore opportunities"}
             </Button>
           </motion.div>
         </motion.div>
