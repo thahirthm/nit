@@ -19,6 +19,15 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
   const [language, setLanguageState] = useState<Language>("en");
 
   useEffect(() => {
+    // Old nit.com.sa links redirect here with ?lang=ar (or en): save it as the visitor's
+    // choice, then drop it from the address bar so the URL stays clean.
+    const url = new URL(window.location.href);
+    const fromLink = url.searchParams.get("lang");
+    if (fromLink === "ar" || fromLink === "en") {
+      window.localStorage.setItem("nit-language", fromLink);
+      url.searchParams.delete("lang");
+      window.history.replaceState(window.history.state, "", url.pathname + url.search + url.hash);
+    }
     const stored = window.localStorage.getItem("nit-language");
     // eslint-disable-next-line react-hooks/set-state-in-effect -- syncing from localStorage, which isn't available during SSR/first render
     if (stored === "ar" || stored === "en") setLanguageState(stored);

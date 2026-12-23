@@ -1,5 +1,5 @@
 import type { NextConfig } from "next";
-import { LEGACY_NEWS_REDIRECTS } from "./src/lib/legacyNewsRedirects";
+import { LEGACY_NEWS_REDIRECTS, LEGACY_PAGE_REDIRECTS } from "./src/lib/legacyNewsRedirects";
 
 const nextConfig: NextConfig = {
   // Inline Tailwind CSS into the HTML so it isn't a render-blocking request (PageSpeed).
@@ -12,6 +12,14 @@ const nextConfig: NextConfig = {
       // Anything else from the old news section (listing pages, Arabic-slug posts) lands on the media page.
       { source: "/news/:path*", destination: "/media", permanent: true },
       { source: "/ar/news/:path*", destination: "/media", permanent: true },
+      // Old nit.com.sa pages (/ar/..., /en/...) still listed by search engines; nit.com.sa forwards
+      // the path here, so map each one to its new page. ?lang=ar opens the Arabic version.
+      ...LEGACY_PAGE_REDIRECTS.flatMap(([oldPath, newPath]) => [
+        { source: `/ar${oldPath}`, destination: `${newPath}?lang=ar`, permanent: true },
+        { source: `/en${oldPath}`, destination: newPath, permanent: true },
+      ]),
+      { source: "/ar/:path*", destination: "/?lang=ar", permanent: true },
+      { source: "/en/:path*", destination: "/", permanent: true },
     ];
   },
   images: {

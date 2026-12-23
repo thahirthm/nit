@@ -151,3 +151,22 @@ export const LEGACY_NEWS_REDIRECTS: [source: string, destination: string][] = [
   ["/news/nesma-electric-awarded-kaust-substation-contract", "/media/nesma-electric-wins-the-kaust-2-substation-epc-contract"],
   ["/ar/news/nesma-electric-awarded-kaust-substation-contract", "/media/nesma-electric-wins-the-kaust-2-substation-epc-contract"],
 ];
+
+// Old nit.com.sa page paths (without the /ar or /en prefix) mapped to the new pages.
+// Anything not listed here falls through to the home page (see next.config.ts).
+export const LEGACY_PAGE_REDIRECTS: [oldPath: string, newPath: string][] = [
+  ["", "/"],
+  ["/home", "/"],
+  ["/about", "/about"],
+  ["/about-us", "/about"],
+  ["/infrastructure", "/solutions/infrastructure"],
+  ["/technology", "/solutions/technology"],
+  ["/solutions", "/solutions"],
+  ["/services", "/solutions"],
+  ["/projects", "/projects"],
+  ["/careers", "/careers"],
+  ["/contact", "/contact"],
+  ["/contact-us", "/contact"],
+  ["/investors", "/investors"],
+  ["/media", "/media"],
+];
